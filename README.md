@@ -1,19 +1,19 @@
 # Crop_and_weed_detection
 we made the crop and weed detection model using YOLOV3 on agricultural image data.
-![](https://github.com/ravirajsinh45/Crop_and_weed_detection/blob/master/performing_detection/data/detection/detection.jpg)
+![](https://github.com/gaurav5502/Crop_and_weed_detection/blob/master/performing_detection/data/detection/detection.jpg)
 
 
 
-![](https://github.com/ravirajsinh45/Crop_and_weed_detection/blob/master/performing_detection/data/detection/detection_1.jpeg)
+![](https://github.com/gaurav5502/Crop_and_weed_detection/blob/master/performing_detection/data/detection/detection_1.jpeg)
 
 # Problem
 Weed is unwanted thing in agriculture. Weed use the nutrients, water ,land and many more thihngs that might have gone to crops.Which result less production of required crop.Farmer often use pesticides to remove weed which also affective but some pesticide may stick with crop and may causs problem for humans.
 
 # Data
-we using our dataset uploaded on [kaggle](https://www.kaggle.com/ravirajsinh45/crop-and-weed-detection-data-with-bounding-boxes).
+we using our dataset uploaded on [kaggle](https://www.kaggle.com/gaurav5502/crop-and-weed-detection-data-with-bounding-boxes).
 This dataset contains 1300 images of sesame crops and different types of weeds with each image labels.
 Each image is a 512 X 512 color image. Labels for images are in YOLO format.
-Data on https://www.kaggle.com/ravirajsinh45/crop-and-weed-detection-data-with-bounding-boxes
+Data on https://www.kaggle.com/gaurav5502/crop-and-weed-detection-data-with-bounding-boxes
 
 # Some images
 ### sesame crop
@@ -51,7 +51,7 @@ Data on https://www.kaggle.com/ravirajsinh45/crop-and-weed-detection-data-with-b
 
     * Now open Anaconda Prompt and clone this repo
    ```
-   (base) C:\Users\user> git clone https://github.com/ravirajsinh45/Crop_and_weed_detection.git
+   (base) C:\Users\user> git clone https://github.com/gaurav5502/Crop_and_weed_detection.git
     ```  
      - (Optional) If you get any error like **git is not recogize internal command** than run below command
           ```
@@ -92,7 +92,7 @@ Data on https://www.kaggle.com/ravirajsinh45/crop-and-weed-detection-data-with-b
  
 
 
-   * After that open [performing_detection_with_pytorch.ipynb](https://github.com/ravirajsinh45/Crop_and_weed_detection/blob/master/performing_detection/pytorch/performing_detection_with_pytorch.ipynb) and follow alonge. After this you will able to detect crop and weed from images. Explore images from [images](https://github.com/ravirajsinh45/Crop_and_weed_detection/blob/master/performing_detection/data/images) folder.
+   * After that open [performing_detection_with_pytorch.ipynb](https://github.com/gaurav5502/Crop_and_weed_detection/blob/master/performing_detection/pytorch/performing_detection_with_pytorch.ipynb) and follow alonge. After this you will able to detect crop and weed from images. Explore images from [images](https://github.com/gaurav5502/Crop_and_weed_detection/blob/master/performing_detection/data/images) folder.
 
 ### Using OpenCV:-
 
@@ -103,13 +103,13 @@ Data on https://www.kaggle.com/ravirajsinh45/crop-and-weed-detection-data-with-b
     pip install opencv-python
     ```
   
-  * open [detection_with_opencv.ipynb](https://github.com/ravirajsinh45/Crop_and_weed_detection/blob/master/performing_detection/opencv/detection_with_opencv.ipynb) and just run cell. Play with parameters and [images](https://github.com/ravirajsinh45/Crop_and_weed_detection/blob/master/performing_detection/data/images). cheers....!
+  * open [detection_with_opencv.ipynb](https://github.com/gaurav5502/Crop_and_weed_detection/blob/master/performing_detection/opencv/detection_with_opencv.ipynb) and just run cell. Play with parameters and [images](https://github.com/gaurav5502/Crop_and_weed_detection/blob/master/performing_detection/data/images). cheers....!
 
 
 If you have any doubts feel free to ask any quesion at any time:)  
-  * LinkedIn:  https://www.linkedin.com/in/ravirajsinh45/  
-  * Twitter:   www.twitter.com/ravirajsinh45  
-  * Instagram: https://www.instagram.com/ravirajsinh45/  
+  * LinkedIn:  https://www.linkedin.com/in/gaurav5502/  
+  * Twitter:   www.twitter.com/gaurav5502
+  * Instagram: https://www.instagram.com/gaurav5502/  
 
  # Thank You:) 
 
